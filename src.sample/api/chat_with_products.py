@@ -57,6 +57,8 @@ def chat_with_products(messages: list, context: dict = None) -> dict:
 if __name__ == "__main__":
     import argparse
 
+import utils.transport
+import utils.session
     # load command line arguments
     parser = argparse.ArgumentParser()
     parser.add_argument(
